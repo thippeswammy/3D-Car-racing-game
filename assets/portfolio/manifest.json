@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 2,
+  "owner": "thippeswammy",
+  "repo": "3D-Car-racing-game",
+  "updatedAt": "2026-12-12T15:35:24Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "car_racing_gameplay_01.mp4",
+      "poster": "car_racing_gameplay_01.poster.webp",
+      "title": "Unity 3D Car Racing \u2014 Core Track & Vehicle Controls",
+      "width": 852,
+      "height": 480,
+      "duration": 48.8,
+      "hasAudio": false
+    },
+    {
+      "type": "video",
+      "src": "car_racing_desert_highway_timelapse.mp4",
+      "poster": "car_racing_desert_highway_timelapse.poster.webp",
+      "title": "Desert Highway & Stunt Ramp Showcase (2\u00d7)",
+      "width": 1280,
+      "height": 662,
+      "duration": 51.96,
+      "hasAudio": false,
+      "speedFactor": 2,
+      "fullAsset": "car_racing_desert_highway_full_1x.mp4",
+      "fullDuration": 103.9,
+      "fullSizeBytes": 32819346,
+      "fullUrl": "https://github.com/thippeswammy/3D-Car-racing-game/releases/download/portfolio-media/car_racing_desert_highway_full_1x.mp4"
+    },
+    {
+      "type": "video",
+      "src": "car_racing_offroad_terrain_timelapse.mp4",
+      "poster": "car_racing_offroad_terrain_timelapse.poster.webp",
+      "title": "Open-Terrain Off-Road & Stunt Physics (3\u00d7)",
+      "width": 1280,
+      "height": 662,
+      "duration": 54.13,
+      "hasAudio": false,
+      "speedFactor": 3,
+      "fullAsset": "car_racing_offroad_terrain_full_1x.mp4",
+      "fullDuration": 162.43,
+      "fullSizeBytes": 15967231,
+      "fullUrl": "https://github.com/thippeswammy/3D-Car-racing-game/releases/download/portfolio-media/car_racing_offroad_terrain_full_1x.mp4"
+    },
+    {
+      "type": "video",
+      "src": "car_racing_coastal_night_timelapse.mp4",
+      "poster": "car_racing_coastal_night_timelapse.poster.webp",
+      "title": "Coastal Night Palm Highway \u2014 Sports Car Run (2\u00d7)",
+      "width": 1280,
+      "height": 662,
+      "duration": 46.46,
+      "hasAudio": false,
+      "speedFactor": 2,
+      "fullAsset": "car_racing_coastal_night_full_1x.mp4",
+      "fullDuration": 92.9,
+      "fullSizeBytes": 26141977,
+      "fullUrl": "https://github.com/thippeswammy/3D-Car-racing-game/releases/download/portfolio-media/car_racing_coastal_night_full_1x.mp4"
+    },
+    {
+      "type": "video",
+      "src": "car_racing_tunnel_circuit_timelapse.mp4",
+      "poster": "car_racing_tunnel_circuit_timelapse.poster.webp",
+      "title": "High-Speed Tunnel & City Circuit (2\u00d7)",
+      "width": 1280,
+      "height": 662,
+      "duration": 41.27,
+      "hasAudio": false,
+      "speedFactor": 2,
+      "fullAsset": "car_racing_tunnel_circuit_full_1x.mp4",
+      "fullDuration": 82.53,
+      "fullSizeBytes": 17302803,
+      "fullUrl": "https://github.com/thippeswammy/3D-Car-racing-game/releases/download/portfolio-media/car_racing_tunnel_circuit_full_1x.mp4"
+    },
+    {
+      "type": "video",
+      "src": "car_racing_mountain_pass_timelapse.mp4",
+      "poster": "car_racing_mountain_pass_timelapse.poster.webp",
+      "title": "Snowy Mountain Pass \u2014 Extended Driving Run (4\u00d7)",
+      "width": 1280,
+      "height": 662,
+      "duration": 52.96,
+      "hasAudio": false,
+      "speedFactor": 4,
+      "fullAsset": "car_racing_mountain_pass_full_1x.mp4",
+      "fullDuration": 211.87,
+      "fullSizeBytes": 50125449,
+      "fullUrl": "https://github.com/thippeswammy/3D-Car-racing-game/releases/download/portfolio-media/car_racing_mountain_pass_full_1x.mp4"
+    }
+  ]
+}
