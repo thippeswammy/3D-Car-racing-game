@@ -15,12 +15,12 @@
   Automatic Screen Resolution Scaling: Enjoy consistent gameplay across all screen resolutions, thanks to automatic scaling of game elements.
   Person Character Control: Take control of a person character to explore the game world from a new perspective.
   
-## Testing
+## Interactive Showcase & Demo Videos
 
-  To test the game, download the latest release for your platform:
+  Watch all 6 gameplay recordings (Desert Highway, Off-Road Stunt Physics, Coastal Night Highway, High-Speed Tunnel Circuit, and Snowy Mountain Pass) on the portfolio page:
   
-  - [Windows (exe)](link_to_windows_exe)
-  - [Android (apk)](link_to_android_apk)
+  - [Project Details & Demos](https://thippeswammy.github.io/?open=details#repo-3d-car-racing-game)
+  - [Watch in Showreel](https://thippeswammy.github.io/showreel.html#repo-3d-car-racing-game)
 # take a look:
   ![car racing1 - Made with Clipchamp](https://github.com/thippeswammy/3D-Car-racing-game/assets/73697198/41084c0b-0ec9-4d83-960e-ed4c2af02637)
   ![car racing2 - Made with Clipchamp](https://github.com/thippeswammy/3D-Car-racing-game/assets/73697198/ee48aa28-b715-479f-859b-706cdcd7742c)
